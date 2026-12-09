@@ -873,43 +873,6 @@ code {
     transition: background-color 0.3s;
 }
 
-/* Upcoming bootcamp topics */
-.upcoming {
-    margin-top: 14px;
-    padding: 20px 22px;
-    border-radius: var(--radius);
-    border: 1px dashed var(--border-strong);
-}
-
-.upcoming__head {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px 14px;
-    margin-bottom: 14px;
-}
-
-.upcoming__badge {
-    padding: 3px 10px;
-    border-radius: 999px;
-    background: var(--accent-soft);
-    color: var(--accent);
-    font-size: 0.72rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-}
-
-.upcoming__text {
-    font-size: 0.9rem;
-    color: var(--muted);
-}
-
-.chips--upcoming li {
-    background: transparent;
-    border-style: dashed;
-    border-color: var(--border-strong);
-}
-
 /* Languages under the About text */
 .langs {
     margin-top: 8px;
@@ -1335,6 +1298,11 @@ a.feature__media:hover img {
     .bento--ai,
     .grid--3 {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* odd number of cards: let the last one span the full row */
+    .bento--ai > .card:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
     }
 }
 

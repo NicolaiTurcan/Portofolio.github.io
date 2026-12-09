@@ -27,6 +27,13 @@ i18nNodes.forEach(el => { EN[el.dataset.i18n] = el.innerHTML; });
 
 let currentLang = root.getAttribute("lang") === "de" ? "de" : "en";
 
+/* CV download follows the selected language */
+const CV_FILES = {
+    en: "./cv/CV_Nicolai_Turcan_AI_Engineer_EN.pdf",
+    de: "./cv/Lebenslauf_Nicolai_Turcan_AI_Engineer_DE.pdf",
+};
+const cvLinks = document.querySelectorAll("[data-cv]");
+
 function t(key) {
     const dict = (window.I18N && window.I18N[currentLang]) || {};
     return dict[key] !== undefined ? dict[key] : EN[key];
@@ -44,6 +51,7 @@ function applyLanguage(lang) {
     langBtn.querySelectorAll("[data-lang]").forEach(opt => {
         opt.classList.toggle("is-active", opt.dataset.lang === lang);
     });
+    cvLinks.forEach(link => { link.href = CV_FILES[lang]; });
 }
 
 langBtn.addEventListener("click", () => {

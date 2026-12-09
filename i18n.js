@@ -24,6 +24,7 @@ window.I18N = {
         "hero.title": "Ich entwickle Webprodukte —<br><span class=\"accent-text\">und jetzt auch intelligente Systeme.</span>",
         "hero.lead": "Ich bin Nicolai, Fullstack-Entwickler mit <strong>über 4,5 Jahren</strong> Berufserfahrung mit React, TypeScript und Node.js. Derzeit absolviere ich ein Bootcamp in Data Science, Machine Learning &amp; AI Engineering und arbeite mit LLMs, RAG-Pipelines und produktionsreifen KI-Agenten.",
         "hero.cta": "Projekte ansehen",
+        "hero.cv": "Lebenslauf herunterladen",
         "stats.exp.t": "Berufserfahrung",
         "stats.exp.v": "4,5+ <span>Jahre</span>",
         "stats.saas.t": "SaaS allein entwickelt",
@@ -63,9 +64,10 @@ window.I18N = {
         "cardB1": "Python &amp; Daten",
         "cardB2": "Statistik",
         "cardB6": "KI-Agenten in Produktion",
+        "cardB7": "Agentic RAG &amp; Memory",
+        "cardB8": "Tools &amp; Multi-Agent",
+        "cardB9": "Evals, Sicherheit &amp; Governance",
         "skills.next": "Als Nächstes auf meiner Liste:",
-        "upcoming.badge": "Demnächst · Wochen 9–11",
-        "upcoming.text": "Das lerne ich als Nächstes im Bootcamp, bis Januar 2027:",
 
         // Projects
         "projects.eyebrow": "03 · Projekte",
@@ -124,6 +126,7 @@ window.I18N = {
         "contact.title": "Lassen Sie uns gemeinsam etwas Sinnvolles bauen.",
         "contact.lead": "Ich bin offen für Rollen in Fullstack, Frontend und AI Engineering. Am schnellsten erreichen Sie mich über LinkedIn.",
         "contact.cta": "Auf LinkedIn vernetzen",
+        "contact.cv": "Lebenslauf herunterladen",
         "footer.text": "Nicolai Turcan · Design &amp; Code von mir"
     }
 };
